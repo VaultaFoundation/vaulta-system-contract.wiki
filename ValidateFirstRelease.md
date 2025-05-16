@@ -23,8 +23,7 @@ cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF ..
 3) Validate 
 Take the checksum you generated in step 1 and use it to verify the contract. 
 ```
-echo  "718b4773953cae5a21803b7b585d0e17d988b4d3d5d0cabcc57a143ec99a31a6 contr
-acts/system.wasm"  | sha256sum  --check
+echo  "718b4773953cae5a21803b7b585d0e17d988b4d3d5d0cabcc57a143ec99a31a6 contracts/system.wasm"  | sha256sum  --check
 ```
 
 `contracts/system.wasm: OK`

@@ -18,7 +18,7 @@ saving wasm to /tmp/core.vaulta.wasm
 
 ## Get the checksum for the onchain code 
 For example if the code is in a file named `/tmp/core.vaulta.wasm`
-`sha256sum /tmp/core.vaulta.wasm`
+Run this command `sha256sum /tmp/core.vaulta.wasm`
 
 The resulting checksum should be `718b4773953cae5a21803b7b585d0e17d988b4d3d5d0cabcc57a143ec99a31a6`
 
